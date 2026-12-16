@@ -7,7 +7,8 @@ BSc Computer Science (2024) and BSc Mathematics (2025), University of Warsaw.
 MSc Computer Science and Engineering at Politecnico di Milano (expected 2027). Alongside the
 degree I run applied-AI projects with industry partners at
 [Polimi Data Scientists](#polimi-data-scientists-20252026).
-Hooked on algorithmic competitions and hackathons since school — see [Competitions](#competitions).
+In 2026 I finished 2nd in the League of Robot Runners, competing solo, and reached the Cambridge Battlecode
+final with my team — see [Competitions](#competitions).
 
 - **Email**: [jan@wangrat.com](mailto:jan@wangrat.com)
 - **LinkedIn**: [jan-wangrat](https://www.linkedin.com/in/jan-wangrat-b2b651236/)
@@ -49,6 +50,53 @@ What I work with on the backend and data side:
 
 Neural Alpha's code and data belong to Neural Alpha — none of it is published here, and nothing above
 goes past what the company states publicly plus the technologies involved.
+
+---
+
+## Competitions
+
+### League of Robot Runners 2026 — 2nd of 68 teams, competing solo
+
+International multi-robot coordination competition sponsored by Amazon Robotics and co-hosted with
+AAMAS 2026. I entered alone as *Trzy Kwaterki* and finished **2nd on all three tracks** (Combined,
+Execution, Scheduling).
+
+The task is to assign jobs and plan paths for up to 10,000 warehouse robots, with one second of compute
+per round and tasks revealed online. My solution uses optimal Hungarian matching on smaller fleets, guide
+paths from traffic-flow optimisation (Frank–Wolfe), a tick-by-tick executor, and per-map tactics such as
+zoning and one-way cells. A GitHub Actions queue kept submitting entries unattended for three months.
+
+*C++, OpenMP, Python* · [paper](https://expo26.leagueofrobotrunners.org/resources/trzy-kwaterki.pdf) · [code in the official archive](https://github.com/MAPF-Competition/Code-Archive/tree/master/2026%20Competition/Team_Trzy_Kwaterki) ·
+[leaderboard](https://www.leagueofrobotrunners.org/leaderboard)
+
+### Cambridge Battlecode 2026 — finalist, top 8 of 831 teams
+
+AI programming competition sponsored by Hudson River Trading, Citadel, G-Research, Jane Street, QRT,
+QuantCo and Anthropic, among others. Our team, also *Trzy Kwaterki*, was one of 16 in the live final at
+the Cambridge Union on 18 November 2026 and finished joint 7th–8th.
+
+Teams of champions race to collect and deliver gems. Every unit runs its own copy of the program, sees
+only its surroundings and shares 8 bytes of memory with its team, all within a fixed compute budget.
+Each turn our bot prices its options (farm, fight, deliver) on one common scale and picks the best. We
+built our own benchmarks, replay analysis and scouting dashboard to decide which changes to keep.
+
+*C++, WebAssembly, Python* · [competition site](https://battlecode.co.uk) · repo private
+
+### Other results
+
+| Year | Result | |
+| --- | --- | --- |
+| 2026 | **3rd place** — [Hackarena 3.0](https://hackarena.pl), Warsaw | |
+| 2025 | **21st in the final** — Midnight Code Competition, Serbia | |
+| 2025 | **1st place** — Hackarena 2.5, Warsaw | |
+| 2024 | **1st place** — Hackarena 2.0, Warsaw | |
+| 2024 | **3rd place** — AWS DeepRacer Challenge, University of Warsaw | |
+| 2024 | **3rd place** — Goldman Sachs Hackathon, Warsaw | Software engineering track. Code linked below. |
+| — | **Finalist** — Polish Olympiad in Mathematics | One of three **Andrzej Mąkowski Awards** for the best solution to a problem. |
+| — | **Final** without the **Finalist** title — Polish Olympiad in Informatics | |
+
+Also selected for **First Ascent 2025**, Bending Spoons' invitation-only retreat for computer
+science students.
 
 ---
 
@@ -98,9 +146,9 @@ it is benchmarked against, and set up the repository's tooling.
 
 *Python, hmmlearn, DTW clustering, pandas* · [repo](https://github.com/blackswan-quants/marketregime_hmm)
 
-### Publications
+---
 
-PDFs are in [`papers/`](papers).
+## Papers and reports
 
 1. **J. Wangrat**, V. Caracuianu, S. Rajeev, F. Romeo. *Generalist Structured Extraction of Italian
    Transport Documents and Invoices: A Controlled Benchmark of OCR, Layout-Parsing, and
@@ -110,12 +158,14 @@ PDFs are in [`papers/`](papers).
    M. Zappa. *A Comparative Study of Gaussian HMMs and DTW Hierarchical Clustering for S&P 500
    Volatility Regime Identification.* SSRN preprint, April 2026.
    [doi:10.2139/ssrn.6627619](https://doi.org/10.2139/ssrn.6627619)
-3. **J. Wangrat**. *Scheduling, Planning and Execution for Lifelong Multi-Agent Pickup and Delivery
-   in the League of Robot Runners 2026.* Draft, 2026. [PDF](papers/Wangrat_2026_LoRR_Lifelong_MAPD_draft.pdf)
-4. M. Orżanowski, **J. Wangrat**. *NMR Spectral Component Estimation using Unbalanced Optimal Transport
+3. **J. Wangrat**. *Restricting Agents, Guiding Paths, Forming Convoys and Other Mechanisms for Lifelong Multi-Agent Pickup and Delivery in the League of Robot Runners 2026.*
+   Report, League of Robot Runners Virtual Expo 2026. [PDF](https://expo26.leagueofrobotrunners.org/resources/trzy-kwaterki.pdf)
+4. **J. Wangrat**. *Intelligent Job Management: Final Report.* MSc research project supervised by
+   Prof. Danilo Ardagna, Politecnico di Milano, 2026. [PDF](https://github.com/janwan2003/intelligent-job-management/blob/main/documentation/report/main.pdf)
+5. M. Orżanowski, **J. Wangrat**. *NMR Spectral Component Estimation using Unbalanced Optimal Transport
    via Mirror Descent Algorithm.* BSc thesis in Mathematics, University of Warsaw, 2025.
    [PDF](bachelor-thesis-MirrorDescent/NMR_Spectral_Component_Estimation_using_Unbalanced_Optimal_Transport_via_Mirror_Descent_Algorithm.pdf)
-5. S. Dziuda, J. Kołaczyński, J. Szot, **J. Wangrat**. *Language Server for Duckling Programming Language.*
+6. S. Dziuda, J. Kołaczyński, J. Szot, **J. Wangrat**. *Language Server for Duckling Programming Language.*
    BSc thesis in Computer Science, University of Warsaw, 2024.
    [PDF](bachelor-thesis-DucklingLS/Language%20server%20for%20Duckling%20programming%20language.pdf)
 
@@ -128,8 +178,6 @@ Larger projects live in their own repositories. Ordered by how much work went in
 | Year | Project | What it is | Stack | Links |
 | --- | --- | --- | --- | --- |
 | 2026 | **TaxCompass** | AI tax co-pilot for foreign founders opening a business in Italy, live in production. Every answer links to the law it rests on (Normattiva, Agenzia delle Entrate, INPS): multi-agent RAG with inline citations, a deterministic tax engine comparing Italy, Poland and Romania, user accounts with saved chats, and a prerendered SEO site. | LangGraph, FastAPI, pgvector, Azure OpenAI, React, Terraform | [taxcompass.it](https://taxcompass.it) · repo private |
-| 2026 | **Robot fleet planner — League of Robot Runners** | Task assignment and path planning for up to 10,000 warehouse robots, with one second of compute per round and tasks revealed online. Optimal Hungarian matching on smaller rounds, guide paths from traffic-flow optimisation (Frank–Wolfe), a tick-by-tick executor, and per-map tactics such as zoning and traffic lights at bottlenecks. Finished **2nd on all three tracks**. A GitHub Actions queue kept submitting entries unattended for three months. | C++, OpenMP, Python, GitHub Actions | [code in the official archive](https://github.com/MAPF-Competition/Code-Archive/tree/master/2026%20Competition/Team_Trzy_Kwaterki) |
-| 2026 | **Battlecode bot — Cambridge Battlecode** | Bot for a five-week contest in which teams of champions race to collect and deliver gems. Every unit runs its own copy of the program, sees only its surroundings and shares 8 bytes of memory with its team, all within a fixed compute budget. Each turn the bot prices its options (farm, fight, deliver) on one common scale and picks the best. Team project, backed by our own benchmarks, replay analysis and scouting dashboard. Reached the live final: **top 8 of 831 teams**. | C++, WebAssembly, Python | repo private |
 | 2026 | **RewAIre** | AI consulting platform for AI-transformation projects. An AI interviewer (magic-link chat) and Gmail, Calendar and Drive connectors gather evidence of how a company actually works; three agent layers (Observe → Judge → Recommend) turn it into an interactive workflow graph, a verdict on which steps AI can take over, and recommended tools with expected time savings. Three apps over one API: consultant studio, interviewee chat, client view. Three-student Polimi capstone built with [ai71](https://ai71.ai); I own the Judge layer, the app shell and the frontend. | LangGraph, Claude, Gemini, Langfuse, FastAPI, MongoDB, scikit-learn, React, React Flow, Terraform/Azure | repo private |
 | 2026 | **WeGoWhen** | Group trip date finder: everyone marks the days they're free, and a heat map plus ranked date ranges show when the whole group can go. No accounts — the shared link is the only credential. Prerendered, indexable pages in fourteen languages. In use by strangers since September 2026: 350 trips and 1,000+ participants by mid-December. | React, TypeScript, Cloudflare Pages Functions, D1 | [wegowhen.com](https://wegowhen.com) · repo private |
 | 2026 | **Evenroo** | Splits shared costs in a group, exact to the penny. Works offline and syncs when back online, handles several currencies, and has an MCP server so AI assistants can read balances and add expenses. | TypeScript, Cloudflare Workers, Durable Objects, MCP | [evenroo.com](https://evenroo.com) · repo private |
@@ -140,26 +188,6 @@ Larger projects live in their own repositories. Ordered by how much work went in
 | 2026 | **Sandbox Party** | Jackbox-style party game with an LLM game master: authoritative Colyseus server drives the phase machine and the model, a Godot 4.6 screen renders, and everyone plays from their phone over the LAN. | Node.js, Colyseus, Godot/GDScript, Gemini | [repo](https://github.com/janwan2003/sandbox-party) |
 | 2026 | **LLM Calculation Benchmark** | 500 calculation problems with tool-verified ground truth (SymPy / `Fraction`), plus a pipeline that pulls real olympiad problems from published PDFs and an async evaluation notebook. Gemini 2.5 Flash scores 83.4% — and fails on applied multi-step problems, not on the ones labelled hard. | Python, SymPy, LangChain, MongoDB/JSON | [repo](https://github.com/janwan2003/llm-calculation-benchmark) |
 | 2024 | **Goldman Sachs hackathon** | Calendar-integrated scheduling service built in 24 hours; 3rd place. | TypeScript, Python | [frontend](https://github.com/goldman-hackathon/goldman-front) · [backend](https://github.com/goldman-hackathon/goldman-back) |
-
----
-
-## Competitions
-
-| Year | Result | |
-| --- | --- | --- |
-| 2026 | **2nd of 68 teams** — [League of Robot Runners](https://www.leagueofrobotrunners.org) | International multi-agent path-finding competition sponsored by Amazon Robotics, co-hosted with AAMAS 2026. Entered as *Trzy Kwaterki*; 2nd on all three tracks (Combined, Execution, Scheduling), combined score 7.034. Planner described above. |
-| 2026 | **Finalist, top 8 of 831 teams** — [Cambridge Battlecode](https://battlecode.co.uk), Autumn 2026 | Entered as *Trzy Kwaterki*; one of 16 teams in the live final at the Cambridge Union on 18 November, finishing joint 7th–8th. Bot described above. |
-| 2026 | **3rd place** — [Hackarena 3.0](https://hackarena.pl), Warsaw | |
-| 2025 | **21st in the final** — Midnight Code Competition, Serbia | |
-| 2025 | **1st place** — Hackarena 2.5, Warsaw | |
-| 2024 | **1st place** — Hackarena 2.0, Warsaw | |
-| 2024 | **3rd place** — AWS DeepRacer Challenge, University of Warsaw | |
-| 2024 | **3rd place** — Goldman Sachs Hackathon, Warsaw | Software engineering track. Code linked above. |
-| — | **Finalist** — Polish Olympiad in Mathematics | One of three **Andrzej Mąkowski Awards** for the best solution to a problem. |
-| — | **Final** without the **Finalist** title — Polish Olympiad in Informatics | |
-
-Also selected for **First Ascent 2025**, Bending Spoons' invitation-only retreat for computer
-science students.
 
 ---
 
