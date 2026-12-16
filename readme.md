@@ -30,10 +30,26 @@ brings their own methodology — or picks up an off-the-shelf framework like ISS
 questions of a company's own filings, and gets back an answer with the source passage attached. Work
 that took analyst-weeks lands in hours, over a universe most teams can't afford to cover manually.
 
-Publicly stated scale: **1.8M** financial and sustainability disclosures across **200K** public and
-private companies, **2.6M** metrics and KPIs, **17M** news stories for controversy screening, and
-**250K** modelled financial and sustainability concepts. One published engagement assessed 1.4M
-disclosures for 7,000 companies against the TNFD recommendations.
+Publicly stated scale: **4M** financial and sustainability disclosures across **200K** companies,
+**3M** metrics and KPIs, and **49M** news stories. Google featured the company in its 2025 SMB AI
+Playbook for responsible AI, and it was shortlisted for Best ESG & Sustainability Analytics Platform
+at the 2026 ESG Investing Awards.
+
+Some of the published client work the platform runs:
+
+- **[TNFD](https://www.neuralalpha.com/case-studies/neural-alpha-analysis-for-tnfd-2025-status-report)**
+  (Taskforce on Nature-related Financial Disclosures) — AI screening of 1.4M disclosures for its 2025
+  Status Report, and [1,100+ reporting organisations](https://www.neuralalpha.com/case-studies/how-ai-mapped-1100-tnfd-reporters)
+  identified for the 2026 one
+- **[JUST Capital](https://www.neuralalpha.com/case-studies/how-just-capital-is-using-ai-to-power-its-analytics-platform-just-intelligence)**
+  — 400K+ documents across the Russell 1000 turned into about 100K sourced data points
+- **[BGF](https://www.neuralalpha.com/case-studies/how-bgf-uses-neural-alpha-to-transform-portfolio-company-monitoring-and-sustainable-value-creation)**
+  — an automated ESG and climate risk report for every company in its portfolio
+
+These are team results. I have worked on the platform since its start in 2023, from the data
+pipelines and knowledge graph to the API, AI agents and web app. That includes AI assessments of entire
+portfolios, cited Q&A over company filings, report generation, peer benchmarking and financial
+materiality analysis, as well as the AI agents our own engineering team uses.
 
 What I work with on the backend and data side:
 
@@ -61,10 +77,8 @@ International multi-robot coordination competition sponsored by Amazon Robotics 
 AAMAS 2026. I entered alone as *Trzy Kwaterki* and finished **2nd on all three tracks** (Combined,
 Execution, Scheduling).
 
-The task is to assign jobs and plan paths for up to 10,000 warehouse robots, with one second of compute
-per round and tasks revealed online. My solution uses optimal Hungarian matching on smaller fleets, guide
-paths from traffic-flow optimisation (Frank–Wolfe), a tick-by-tick executor, and per-map tactics such as
-zoning and one-way cells. A GitHub Actions queue kept submitting entries unattended for three months.
+The task is to assign jobs to a large fleet of warehouse robots and plan their routes in real time. The
+paper explains my approach.
 
 *C++, OpenMP, Python* · [paper](https://expo26.leagueofrobotrunners.org/resources/trzy-kwaterki.pdf) · [code in the official archive](https://github.com/MAPF-Competition/Code-Archive/tree/master/2026%20Competition/Team_Trzy_Kwaterki) ·
 [leaderboard](https://www.leagueofrobotrunners.org/leaderboard)
@@ -75,10 +89,8 @@ AI programming competition sponsored by Hudson River Trading, Citadel, G-Researc
 QuantCo and Anthropic, among others. Our team, also *Trzy Kwaterki*, was one of 16 in the live final at
 the Cambridge Union on 18 November 2026 and finished joint 7th–8th.
 
-Teams of champions race to collect and deliver gems. Every unit runs its own copy of the program, sees
-only its surroundings and shares 8 bytes of memory with its team, all within a fixed compute budget.
-Each turn our bot prices its options (farm, fight, deliver) on one common scale and picks the best. We
-built our own benchmarks, replay analysis and scouting dashboard to decide which changes to keep.
+We wrote a bot that plays a team strategy game on its own, and built our own benchmarks, replay analysis
+and scouting dashboard to decide which changes to keep.
 
 *C++, WebAssembly, Python* · [competition site](https://battlecode.co.uk) · repo private
 
