@@ -166,20 +166,20 @@ it is benchmarked against, and set up the repository's tooling.
    Transport Documents and Invoices: A Controlled Benchmark of OCR, Layout-Parsing, and
    Vision–Language Pipelines.* Technical report, Politecnico di Milano and AIDEA, 2026.
    First and corresponding author. [PDF](papers/Wangrat_2026_Structured_Extraction_Italian_Transport_Documents.pdf)
-2. L. Pirozzi, G. Talà, S. Zani, M. Misimović, M. Puppo, E. Renzoni, V. Sironi, **J. Wangrat**,
+2. **J. Wangrat**. *Restricting Agents, Guiding Paths, Forming Convoys and Other Mechanisms for Lifelong Multi-Agent Pickup and Delivery in the League of Robot Runners 2026.*
+   Report, League of Robot Runners Virtual Expo 2026. [PDF](https://expo26.leagueofrobotrunners.org/resources/trzy-kwaterki.pdf)
+3. **J. Wangrat**. *Intelligent Job Management: Final Report.* MSc research project supervised by
+   Prof. Danilo Ardagna, Politecnico di Milano, 2026. [PDF](https://github.com/janwan2003/intelligent-job-management/blob/main/documentation/report/main.pdf)
+4. M. Orżanowski, **J. Wangrat**. *NMR Spectral Component Estimation using Unbalanced Optimal Transport
+   via Mirror Descent Algorithm.* BSc thesis in Mathematics, University of Warsaw, 2025.
+   [PDF](bachelor-thesis-MirrorDescent/NMR_Spectral_Component_Estimation_using_Unbalanced_Optimal_Transport_via_Mirror_Descent_Algorithm.pdf)
+5. S. Dziuda, J. Kołaczyński, J. Szot, **J. Wangrat**. *Language Server for Duckling Programming Language.*
+   BSc thesis in Computer Science, University of Warsaw, 2024.
+   [PDF](bachelor-thesis-DucklingLS/Language%20server%20for%20Duckling%20programming%20language.pdf)
+6. L. Pirozzi, G. Talà, S. Zani, M. Misimović, M. Puppo, E. Renzoni, V. Sironi, **J. Wangrat**,
    M. Zappa. *A Comparative Study of Gaussian HMMs and DTW Hierarchical Clustering for S&P 500
    Volatility Regime Identification.* SSRN preprint, April 2026.
    [doi:10.2139/ssrn.6627619](https://doi.org/10.2139/ssrn.6627619)
-3. **J. Wangrat**. *Restricting Agents, Guiding Paths, Forming Convoys and Other Mechanisms for Lifelong Multi-Agent Pickup and Delivery in the League of Robot Runners 2026.*
-   Report, League of Robot Runners Virtual Expo 2026. [PDF](https://expo26.leagueofrobotrunners.org/resources/trzy-kwaterki.pdf)
-4. **J. Wangrat**. *Intelligent Job Management: Final Report.* MSc research project supervised by
-   Prof. Danilo Ardagna, Politecnico di Milano, 2026. [PDF](https://github.com/janwan2003/intelligent-job-management/blob/main/documentation/report/main.pdf)
-5. M. Orżanowski, **J. Wangrat**. *NMR Spectral Component Estimation using Unbalanced Optimal Transport
-   via Mirror Descent Algorithm.* BSc thesis in Mathematics, University of Warsaw, 2025.
-   [PDF](bachelor-thesis-MirrorDescent/NMR_Spectral_Component_Estimation_using_Unbalanced_Optimal_Transport_via_Mirror_Descent_Algorithm.pdf)
-6. S. Dziuda, J. Kołaczyński, J. Szot, **J. Wangrat**. *Language Server for Duckling Programming Language.*
-   BSc thesis in Computer Science, University of Warsaw, 2024.
-   [PDF](bachelor-thesis-DucklingLS/Language%20server%20for%20Duckling%20programming%20language.pdf)
 
 ---
 
