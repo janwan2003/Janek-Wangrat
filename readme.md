@@ -8,7 +8,7 @@ MSc Computer Science and Engineering at Politecnico di Milano (expected 2027). A
 degree I run applied-AI projects with industry partners at
 [Polimi Data Scientists](#polimi-data-scientists-20252026).
 In 2026 I finished 2nd in the League of Robot Runners, competing solo, and reached the Cambridge Battlecode
-final with my team — see [Competitions](#competitions).
+final with my team (see [Competitions](#competitions)).
 
 - **Email**: [jan@wangrat.com](mailto:jan@wangrat.com)
 - **LinkedIn**: [jan-wangrat](https://www.linkedin.com/in/jan-wangrat-b2b651236/)
@@ -26,9 +26,9 @@ final with my team — see [Competitions](#competitions).
 
 [Neural Alpha](https://neuralalpha.com) does sustainability and corporate-performance analytics for
 investors and researchers. The premise is that an ESG score you can't audit is worthless: an analyst
-brings their own methodology — or picks up an off-the-shelf framework like ISSB, CSRD or TNFD — asks
-questions of a company's own filings, and gets back an answer with the source passage attached. Work
-that took analyst-weeks lands in hours, over a universe most teams can't afford to cover manually.
+brings their own methodology, or picks up an off-the-shelf framework like ISSB, CSRD or TNFD, asks
+questions of a company's own filings, and gets back an answer with the source passage attached. Weeks
+of analyst work now take hours, over a universe most teams can't afford to cover manually.
 
 Publicly stated scale: **4M** financial and sustainability disclosures across **200K** companies,
 **3M** metrics and KPIs, and **49M** news stories. Google featured the company in its 2025 SMB AI
@@ -64,8 +64,7 @@ What I work with on the backend and data side:
 - **Neo4j** for the entity graph; **AWS**, **Terraform** and **Helm/Kubernetes** for deployment;
   **Next.js** on the frontend; `uv` and `pnpm` across a Python + TypeScript monorepo
 
-Neural Alpha's code and data belong to Neural Alpha — none of it is published here, and nothing above
-goes past what the company states publicly plus the technologies involved.
+Neural Alpha's code and data belong to the company, so none of it is published here.
 
 ---
 
@@ -89,7 +88,7 @@ AI programming competition sponsored by Hudson River Trading, Citadel, G-Researc
 QuantCo and Anthropic, among others. Our team, also *Trzy Kwaterki*, was one of 16 in the live final at
 the Cambridge Union on 18 November 2026 and finished joint 7th–8th.
 
-We wrote a bot that plays a team strategy game on its own, and built our own benchmarks, replay analysis
+We wrote a bot for a team strategy game and built our own benchmarks, replay analysis
 and scouting dashboard to decide which changes to keep.
 
 *C++, WebAssembly, Python* · [competition site](https://battlecode.co.uk) · repo private
@@ -99,12 +98,12 @@ and scouting dashboard to decide which changes to keep.
 | Year | Result | |
 | --- | --- | --- |
 | 2026 | **3rd place** — [Hackarena 3.0](https://hackarena.pl), Warsaw | |
-| 2025 | **21st in the final** — Midnight Code Competition, Serbia | |
+| 2025 | **21st in the final** — Midnight Code Cup, Serbia | |
 | 2025 | **1st place** — Hackarena 2.5, Warsaw | |
 | 2024 | **1st place** — Hackarena 2.0, Warsaw | |
 | 2024 | **3rd place** — AWS DeepRacer Challenge, University of Warsaw | |
 | 2024 | **3rd place** — Goldman Sachs Hackathon, Warsaw | Software engineering track. Code linked below. |
-| — | **Finalist** — Polish Olympiad in Mathematics | One of three **Andrzej Mąkowski Awards** for the best solution to a problem. |
+| — | **Finalist** — Polish Mathematical Olympiad | One of three **Andrzej Mąkowski Awards** for the best solution to a problem. |
 | — | **Final** without the **Finalist** title — Polish Olympiad in Informatics | |
 
 Also selected for **First Ascent 2025**, Bending Spoons' invitation-only retreat for computer
@@ -190,7 +189,7 @@ Larger projects live in their own repositories. Ordered by how much work went in
 | Year | Project | What it is | Stack | Links |
 | --- | --- | --- | --- | --- |
 | 2026 | **TaxCompass** | AI tax co-pilot for foreign founders opening a business in Italy, live in production with 2,000+ visitors since June 2026. Every answer links to the law it rests on (Normattiva, Agenzia delle Entrate, INPS): multi-agent RAG with inline citations, a deterministic tax engine comparing Italy, Poland and Romania, user accounts with saved chats, and a prerendered SEO site. | LangGraph, FastAPI, pgvector, Azure OpenAI, React, Terraform | [taxcompass.it](https://taxcompass.it) · repo private |
-| 2026 | **RewAIre** | AI consulting platform for AI-transformation projects. An AI interviewer (magic-link chat) and Gmail, Calendar and Drive connectors gather evidence of how a company actually works; three agent layers (Observe → Judge → Recommend) turn it into an interactive workflow graph, a verdict on which steps AI can take over, and recommended tools with expected time savings. Three apps over one API: consultant studio, interviewee chat, client view. Three-student Polimi capstone built with [ai71](https://ai71.ai); I own the Judge layer, the app shell and the frontend. | LangGraph, Claude, Gemini, Langfuse, FastAPI, MongoDB, scikit-learn, React, React Flow, Terraform/Azure | repo private |
+| 2026 | **RewAIre** | AI consulting platform for AI-transformation projects. An AI interviewer (magic-link chat) and Gmail, Calendar and Drive connectors gather evidence of how a company works; three agent layers (Observe → Judge → Recommend) turn it into an interactive workflow graph, a verdict on which steps AI can take over, and recommended tools with expected time savings. Three apps over one API: consultant studio, interviewee chat, client view. Three-student Polimi capstone built with [ai71](https://ai71.ai); I own the Judge layer, the app shell and the frontend. | LangGraph, Claude, Gemini, Langfuse, FastAPI, MongoDB, scikit-learn, React, React Flow, Terraform/Azure | repo private |
 | 2026 | **WeGoWhen** | Group trip date finder: everyone marks the days they're free, and a heat map plus ranked date ranges show when the whole group can go. In use by strangers since September 2026: 350 trips and 1,000+ participants by mid-December. | React, TypeScript, Cloudflare Pages Functions, D1 | [wegowhen.com](https://wegowhen.com) · repo private |
 | 2026 | **Evenroo** | Splits shared costs in a group, exact to the penny. Works offline and syncs when back online, handles several currencies, and has an MCP server so AI assistants can read balances and add expenses. | TypeScript, Cloudflare Workers, Durable Objects, MCP | [evenroo.com](https://evenroo.com) · repo private |
 | 2025–26 | **Embedding Model Selection Platform** | Benchmarks embedding models on your own documents, so you choose by retrieval quality on your data rather than a public leaderboard. Team project, serverless on Azure. | FastAPI, React, Azure Functions, Cosmos DB, Azure OpenAI | [repo](https://github.com/EmbedMatch/embedding-project-cloud) |
@@ -198,7 +197,7 @@ Larger projects live in their own repositories. Ordered by how much work went in
 | 2026 | **Exploding Kittens on your LAN** | Self-hosted card game for 2–10 players: authoritative Socket.IO server owns all hidden state, shared TypeScript types make a protocol break a compile error, 108 tests over the rules engine (Nope-on-Nope stacking included). | TypeScript, Socket.IO, React | [repo](https://github.com/janwan2003/exploding-kittens-lan) |
 | 2026 | **PokerChips** | Poker chips on phones: one Android phone hosts the game, everyone else scans a QR code and plays in the browser over local Wi-Fi. Every action is journaled on the host, so a crashed app or a dead phone resumes exactly where it stopped. | Kotlin, Android | [repo](https://github.com/janwan2003/pokerchips) |
 | 2026 | **Sandbox Party** | Jackbox-style party game with an LLM game master: authoritative Colyseus server drives the phase machine and the model, a Godot 4.6 screen renders, and everyone plays from their phone over the LAN. | Node.js, Colyseus, Godot/GDScript, Gemini | [repo](https://github.com/janwan2003/sandbox-party) |
-| 2026 | **LLM Calculation Benchmark** | 500 calculation problems with tool-verified ground truth (SymPy / `Fraction`), plus a pipeline that pulls real olympiad problems from published PDFs and an async evaluation notebook. Gemini 2.5 Flash scores 83.4% — and fails on applied multi-step problems, not on the ones labelled hard. | Python, SymPy, LangChain, MongoDB/JSON | [repo](https://github.com/janwan2003/llm-calculation-benchmark) |
+| 2026 | **LLM Calculation Benchmark** | 500 calculation problems with tool-verified ground truth (SymPy / `Fraction`), plus a pipeline that pulls real olympiad problems from published PDFs and an async evaluation notebook. Gemini 2.5 Flash scores 83.4%; it fails on applied multi-step problems, not on the ones labelled hard. | Python, SymPy, LangChain, MongoDB/JSON | [repo](https://github.com/janwan2003/llm-calculation-benchmark) |
 | 2024 | **Goldman Sachs hackathon** | Calendar-integrated scheduling service built in 24 hours; 3rd place. | TypeScript, Python | [frontend](https://github.com/goldman-hackathon/goldman-front) · [backend](https://github.com/goldman-hackathon/goldman-back) |
 
 ---
